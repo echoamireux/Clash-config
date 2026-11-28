@@ -22,6 +22,7 @@ host-suffix, media.doven.tv, direct
 host-suffix, emby1.liustar.click, direct
 host-suffix, hxd.as174.de, direct
 host-suffix, micu.hk, direct
+host-suffix, 5671234.xyz, direct
 
 # Proxy
 ip-cidr, 199.245.176.43/32, proxy

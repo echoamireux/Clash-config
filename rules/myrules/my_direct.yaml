@@ -1,12 +1,12 @@
 # NAME: my_direct
 # AUTHOR: echo
-# UPDATED: 2026-11-20
+# UPDATED: 2026-11-28
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 16
+# DOMAIN-SUFFIX: 17
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # PROCESS-NAME: 0
-# TOTAL: 18
+# TOTAL: 19
 payload:
   - DOMAIN-SUFFIX,mgtv.ottiptv.cc
   - DOMAIN-SUFFIX,live.ottiptv.cc
@@ -26,3 +26,4 @@ payload:
   - DOMAIN-SUFFIX,emby1.liustar.click
   - DOMAIN-SUFFIX,hxd.as174.de
   - DOMAIN-SUFFIX,micu.hk
+  - DOMAIN-SUFFIX,5671234.xyz
