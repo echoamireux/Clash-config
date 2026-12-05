@@ -48,6 +48,9 @@ host-suffix, slack-core.com, 美国节点
 host-suffix, slack.com, 美国节点
 host-suffix, api.68886888.xyz, 美国节点
 host-suffix, emby.as174.de, 美国节点
+host, clientservices.googleapis.com, 美国节点
+host-suffix, googleapis.com, 美国节点
+host-suffix, gemini.google.com, 美国节点
 
 # Other policies
 host-suffix, dzmm.ai, 国际媒体

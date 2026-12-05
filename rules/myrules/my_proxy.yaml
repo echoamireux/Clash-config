@@ -1,18 +1,19 @@
 # NAME: my_proxy
 # AUTHOR: echo
-# UPDATED: 2026-11-20
-# DOMAIN: 5
-# DOMAIN-SUFFIX: 16
+# UPDATED: 2026-12-05
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 18
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 2
 # PROCESS-NAME: 0
-# TOTAL: 24
+# TOTAL: 27
 payload:
 - DOMAIN,play-edge.itunes.apple.com
 - DOMAIN,known-issues.apple.com
 - DOMAIN,hls-amt.itunes.apple.com
 - DOMAIN,linear.tv.apple.com
 - DOMAIN,7pal.short.gy
+- DOMAIN,clientservices.googleapis.com
 - DOMAIN-SUFFIX,linux.do
 - DOMAIN-SUFFIX,emby.wtf
 - DOMAIN-SUFFIX,events.waastudios.dpdns.org
@@ -29,6 +30,8 @@ payload:
 - DOMAIN-SUFFIX,emby.as174.de
 - DOMAIN-SUFFIX,dzmm.ai
 - DOMAIN-SUFFIX,ahhhhfs.com
+- DOMAIN-SUFFIX,googleapis.com
+- DOMAIN-SUFFIX,gemini.google.com
 - IP-CIDR,199.245.176.43/32
 - IP-CIDR,206.212.244.23/32
 - DOMAIN-KEYWORD,drift
