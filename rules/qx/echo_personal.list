@@ -23,6 +23,9 @@ host-suffix, emby1.liustar.click, direct
 host-suffix, hxd.as174.de, direct
 host-suffix, micu.hk, direct
 host-suffix, 5671234.xyz, direct
+host-suffix, ghfast.top, direct
+host-suffix, ghproxy.net, direct
+host-suffix, klingai.com, direct
 
 # Proxy
 ip-cidr, 199.245.176.43/32, proxy
@@ -31,6 +34,7 @@ ip-cidr, 206.212.244.23/32, proxy
 host-suffix, tgbot-sub.sharewithyou.dpdns.org, proxy
 host-suffix, iptv.yang-1989.xyz, proxy
 host-suffix, emby.wtf, proxy
+host-suffix, githubusercontent.com, proxy
 host-suffix, linux.do, 国际媒体
 
 # US nodes
@@ -40,8 +44,6 @@ host-suffix, linear.tv.apple.com, 美国节点
 host-suffix, hls-amt.itunes.apple.com, 美国节点
 host-suffix, known-issues.apple.com, 美国节点
 host-suffix, play-edge.itunes.apple.com, 美国节点
-host-suffix, ghproxy.net, 美国节点
-host-suffix, githubusercontent.com, 美国节点
 host-suffix, slack-msgs.com, 美国节点
 host-suffix, slack-edge.com, 美国节点
 host-suffix, slack-core.com, 美国节点

@@ -1,12 +1,12 @@
 # NAME: my_direct
 # AUTHOR: echo
-# UPDATED: 2026-11-28
+# UPDATED: 2026-12-12
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 17
+# DOMAIN-SUFFIX: 20
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # PROCESS-NAME: 0
-# TOTAL: 19
+# TOTAL: 22
 payload:
   - DOMAIN-SUFFIX,mgtv.ottiptv.cc
   - DOMAIN-SUFFIX,live.ottiptv.cc
@@ -20,10 +20,13 @@ payload:
   - DOMAIN-SUFFIX,live-video.net
   - DOMAIN-SUFFIX,5721004.xyz
   - DOMAIN-SUFFIX,new.sharedchat.cc
-  - IP-CIDR,100.64.0.0/10
+  - IP-CIDR,100.64.0.0/10,no-resolve
   - DOMAIN-SUFFIX,app.raindrop.io
   - DOMAIN-SUFFIX,media.doven.tv
   - DOMAIN-SUFFIX,emby1.liustar.click
   - DOMAIN-SUFFIX,hxd.as174.de
   - DOMAIN-SUFFIX,micu.hk
   - DOMAIN-SUFFIX,5671234.xyz
+  - DOMAIN-SUFFIX,ghfast.top
+  - DOMAIN-SUFFIX,ghproxy.net
+  - DOMAIN-SUFFIX,klingai.com

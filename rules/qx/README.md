@@ -11,6 +11,6 @@ https://raw.githubusercontent.com/echoamireux/Clash-config/refs/heads/main/rules
 
 这个 list 使用 QX 原生格式，例如 `host-suffix`、`host`、`ip-cidr` 和 `host-keyword`。文件里包含多个策略，因此不要添加 `force-policy`，否则所有规则都会被强制改成同一个策略。
 
-Clash 侧只维护两个 provider：`my_direct.yaml` 和 `my_proxy.yaml`。Clash 的 `MyProxy` 统一绑定到 `国际媒体`，所以 QX 中的 `proxy`、美国节点、国际媒体、自动选择和香港节点规则，在 Clash 中都会通过 `MyProxy` 走国际媒体；这是两种客户端策略模型不同造成的结果。
+Clash 侧只维护两个自定义 provider：`my_direct.yaml` 和 `my_proxy.yaml`。Clash 的 `MyProxy` 统一绑定到 `国际媒体`，而 Google/Gemini 校验、GitHub 与静态大文件下载则直接在 `mymihomoparty.yaml` 中交由 `AI服务` 和 `低倍率下载` 分流；QX 侧沿用墨鱼原有策略名（不引入 Clash 新增的 `低倍率下载` 等组名），并保留 `googleapis.com`、`gemini.google.com`、`clientservices.googleapis.com` 走 `美国节点`，以保证 iOS 端 Gemini App 稳定。
 
 修改 list 后提交到 GitHub，QX 到达 `update-interval` 后会刷新；也可以在 QX 中手动更新远程资源。确认远程资源正常后，再从 Echo 的 `[filter_local]` 删除已经迁移到这个 list 的个人规则。

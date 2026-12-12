@@ -1,27 +1,24 @@
 # NAME: my_proxy
 # AUTHOR: echo
-# UPDATED: 2026-12-05
-# DOMAIN: 6
-# DOMAIN-SUFFIX: 18
+# UPDATED: 2026-12-12
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 14
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 2
 # PROCESS-NAME: 0
-# TOTAL: 27
+# TOTAL: 22
 payload:
 - DOMAIN,play-edge.itunes.apple.com
 - DOMAIN,known-issues.apple.com
 - DOMAIN,hls-amt.itunes.apple.com
 - DOMAIN,linear.tv.apple.com
 - DOMAIN,7pal.short.gy
-- DOMAIN,clientservices.googleapis.com
 - DOMAIN-SUFFIX,linux.do
 - DOMAIN-SUFFIX,emby.wtf
 - DOMAIN-SUFFIX,events.waastudios.dpdns.org
 - DOMAIN-SUFFIX,tgbot-sub.sharewithyou.dpdns.org
 - DOMAIN-SUFFIX,iptv.yang-1989.xyz
 - DOMAIN-SUFFIX,card.779.chat
-- DOMAIN-SUFFIX,ghproxy.net
-- DOMAIN-SUFFIX,githubusercontent.com
 - DOMAIN-SUFFIX,slack-msgs.com
 - DOMAIN-SUFFIX,slack-edge.com
 - DOMAIN-SUFFIX,slack-core.com
@@ -30,8 +27,6 @@ payload:
 - DOMAIN-SUFFIX,emby.as174.de
 - DOMAIN-SUFFIX,dzmm.ai
 - DOMAIN-SUFFIX,ahhhhfs.com
-- DOMAIN-SUFFIX,googleapis.com
-- DOMAIN-SUFFIX,gemini.google.com
-- IP-CIDR,199.245.176.43/32
-- IP-CIDR,206.212.244.23/32
+- IP-CIDR,199.245.176.43/32,no-resolve
+- IP-CIDR,206.212.244.23/32,no-resolve
 - DOMAIN-KEYWORD,drift
