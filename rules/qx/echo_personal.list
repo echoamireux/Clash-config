@@ -26,6 +26,7 @@ host-suffix, 5671234.xyz, direct
 host-suffix, ghfast.top, direct
 host-suffix, ghproxy.net, direct
 host-suffix, klingai.com, direct
+host, persistent.oaistatic.com, direct
 
 # Proxy
 ip-cidr, 199.245.176.43/32, proxy

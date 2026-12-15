@@ -1,12 +1,12 @@
 # NAME: my_direct
 # AUTHOR: echo
-# UPDATED: 2026-12-12
-# DOMAIN: 1
+# UPDATED: 2026-12-15
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 20
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 1
 # PROCESS-NAME: 0
-# TOTAL: 22
+# TOTAL: 23
 payload:
   - DOMAIN-SUFFIX,mgtv.ottiptv.cc
   - DOMAIN-SUFFIX,live.ottiptv.cc
@@ -30,3 +30,4 @@ payload:
   - DOMAIN-SUFFIX,ghfast.top
   - DOMAIN-SUFFIX,ghproxy.net
   - DOMAIN-SUFFIX,klingai.com
+  - DOMAIN,persistent.oaistatic.com
