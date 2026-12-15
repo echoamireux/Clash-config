@@ -10,12 +10,12 @@ icon: |-
 #==========================================
 # @ConfigName        Echo自用MihomoParty配置文件
 # @Author            @echoamireux 💡
-# @UpdateTime        2026/12/12 13:15 UTC/GMT +8
+# @UpdateTime        2026/12/15 22:03 UTC/GMT +8
 # @Function          支持手动选择、自动测速、广告屏蔽、低倍率下载、兜底分流、按国家分组节点、策略图标等
 # @mihomo-party      https://github.com/mihomo-party-org/mihomo-party/releases
 # @howtouse          主界面添加本配置[覆写]，然后使用内置的[SubStore]添加机场，之后去[订阅管理]，在配置的[编辑信息]中绑定机场订阅，开启系统代理即可使用
 # @Thanks            @blackmatrix7, @Fndroid, @Anti, @Orz-3, @Koolson, @soffchen, @ACL4SSR, @Cats-Team
-# @ConfigVersion     1.0.20
+# @ConfigVersion     1.0.21
 # @ConfigUrl
 #==========================================
 
@@ -84,6 +84,7 @@ rules:
   # 个人代理规则（优先于远程公共规则）
   - RULE-SET,MyProxy,国际媒体
   # 纯静态大包/扩展/镜像下载走低倍率节点（抢在 OpenAi / GlobalMedia 宽规则之前）
+  - DOMAIN,persistent.oaistatic.com,低倍率下载
   - DOMAIN,storage.googleapis.com,低倍率下载
   - DOMAIN,clients2.googleusercontent.com,低倍率下载
   - DOMAIN,optimizationguide-pa.googleapis.com,低倍率下载
